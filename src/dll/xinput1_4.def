@@ -1,0 +1,14 @@
+LIBRARY XInput1_4.dll
+EXPORTS
+    XInputGetState = proxy_XInputGetState @2
+    XInputSetState = proxy_XInputSetState @3
+    XInputGetCapabilities = proxy_XInputGetCapabilities @4
+    XInputEnable = proxy_XInputEnable @5
+    XInputGetDSoundAudioDeviceGuids = proxy_XInputGetDSoundAudioDeviceGuids @6
+    XInputGetBatteryInformation = proxy_XInputGetBatteryInformation @7
+    XInputGetKeystroke = proxy_XInputGetKeystroke @8
+    XInputGetAudioDeviceIds = proxy_XInputGetAudioDeviceIds @9
+    XInputGetStateEx = proxy_XInputGetStateEx @100 NONAME
+    XInputWaitForGuideButton = proxy_Ord101 @101 NONAME
+    XInputCancelGuideButtonWait = proxy_Ord102 @102 NONAME
+    XInputPowerOffController = proxy_Ord103 @103 NONAME
